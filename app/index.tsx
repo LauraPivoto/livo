@@ -1,7 +1,10 @@
 import { Image, View, Text, Touchable, TouchableOpacity } from "react-native";
 import CustomInput from "./components/input";
+import { useRouter } from "expo-router";
 
 export default function HomeScreen() {
+  const router = useRouter();
+
   return (
     <View
       style={{
@@ -13,21 +16,31 @@ export default function HomeScreen() {
         style={{ width: 150, height: 150 }}
       />
       <Text style={{ fontSize: 30, marginBottom: 20 }}>Livo</Text>
-      <View style={{ backgroundColor: 'white', gap: 2, flexDirection: 'column', width: '80%', alignItems: 'center', padding: 10, borderRadius: 10 }}>
+      <View style={{
+        backgroundColor: 'white', gap: 2, flexDirection: 'column', width: '90%', alignItems: 'center', padding: 10, borderRadius: 10,
+        elevation: 5,
+      }}>
         <Text style={{ fontSize: 20, marginBottom: 5 }}>Olá</Text>
         <Text style={{ fontSize: 15, marginBottom: 5 }}>Entre com sua conta</Text>
         <CustomInput placeholder={"Nome de usuário"} icon={require("../assets/images/profile.png")} ></CustomInput>
         <CustomInput placeholder={"Senha"} icon={require("../assets/images/lock.png")} ></CustomInput>
-        <Text style={{ alignSelf: 'flex-end', color: '#ca2222ff', marginTop: 5, fontSize: 12 }}>
-          Esqueci minha senha
-        </Text>
-        <View style={{ width: '100%', margin: 10, backgroundColor: '#8D3E3E', alignContent: 'center', alignItems: 'center', padding: 15, borderRadius: 10 }}>
+        <TouchableOpacity style={{ alignSelf: 'flex-end', marginTop: 5 }}>
+          <Text style={{ color: '#ca2222ff', fontSize: 12 }}>
+            Esqueci minha senha
+          </Text>
+        </TouchableOpacity>
+        <View style={{ width: '100%', marginHorizontal: 10, marginVertical: '5%', backgroundColor: '#8D3E3E', alignContent: 'center', alignItems: 'center', padding: 15, borderRadius: 10 }}>
           <TouchableOpacity>
             <Text style={{ color: 'white' }}>Entrar</Text>
           </TouchableOpacity>
         </View>
       </View>
-      <Text>Não tem uma conta? Crie uma</Text>
-    </View>
+      <View >
+        <TouchableOpacity onPress={() => router.push("../Register")} style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center' }}>
+          <Text style={{ marginTop: '10%' }}>Não tem uma conta?</Text>
+          <Text style={{ marginTop: '10%', fontWeight: 'bold', marginLeft: '1%' }}>Crie uma</Text>
+        </TouchableOpacity>
+      </View>
+    </View >
   );
 }
