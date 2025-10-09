@@ -1,8 +1,11 @@
 import { Image, View, Text, Touchable, TouchableOpacity } from "react-native";
 import CustomInput from "./components/input";
 import { useRouter } from "expo-router";
+import { useState } from "react";
+import LoginSuccess from "./components/login-sucess-modal";
 
 export default function HomeScreen() {
+  const [modalVisible, setModalVisible] = useState(false);
   const router = useRouter();
 
   return (
@@ -29,11 +32,11 @@ export default function HomeScreen() {
             Esqueci minha senha
           </Text>
         </TouchableOpacity>
-        <View style={{ width: '100%', marginHorizontal: 10, marginVertical: '5%', backgroundColor: '#8D3E3E', alignContent: 'center', alignItems: 'center', padding: 15, borderRadius: 10 }}>
-          <TouchableOpacity>
+        <TouchableOpacity onPress={() => setModalVisible(true)} style={{ width: '100%', justifyContent: 'center', alignItems: 'center' }}>
+          <View style={{ width: '100%', marginHorizontal: 10, marginVertical: '5%', backgroundColor: '#8D3E3E', alignContent: 'center', alignItems: 'center', padding: 15, borderRadius: 10 }}>
             <Text style={{ color: 'white' }}>Entrar</Text>
-          </TouchableOpacity>
-        </View>
+          </View>
+        </TouchableOpacity>
       </View>
       <View >
         <TouchableOpacity onPress={() => router.push("../Register")} style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center' }}>
@@ -41,6 +44,7 @@ export default function HomeScreen() {
           <Text style={{ marginTop: '10%', fontWeight: 'bold', marginLeft: '1%' }}>Crie uma</Text>
         </TouchableOpacity>
       </View>
+      <LoginSuccess visible={modalVisible} onClose={() => setModalVisible(false)} />
     </View >
   );
 }
