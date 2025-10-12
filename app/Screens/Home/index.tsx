@@ -21,7 +21,7 @@ export default function HomeScreen() {
             }}
         >
             <View>
-                <Text style={{ marginLeft: '5%', marginTop: '10%', color: '#8D3E3E', fontWeight: 'bold', fontSize: 15 }}>Sua ofensiva essa semana:</Text>
+                <Text style={{ marginLeft: '5%', marginTop: '10%', color: '#8D3E3E', fontWeight: 'bold', fontSize: 18 }}>Sua ofensiva essa semana:</Text>
                 <View style={{ flexDirection: 'row', alignItems: 'center', gap: 5, marginTop: '2%' }}>
                     <View style={{
                         backgroundColor: 'white',
