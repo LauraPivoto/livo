@@ -46,7 +46,7 @@ const styles = StyleSheet.create({
         alignItems: 'center',
         backgroundColor: 'white',
         borderWidth: 1,
-        borderColor: '#222',
+        borderColor: '#bbb',
         borderRadius: 8,
         padding: 16,
         marginBottom: 16,
