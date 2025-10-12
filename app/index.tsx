@@ -4,7 +4,7 @@ import { useRouter } from "expo-router";
 import { useState } from "react";
 import LoginSuccess from "./components/login-sucess-modal";
 
-export default function HomeScreen() {
+export default function Login() {
   const [modalVisible, setModalVisible] = useState(false);
   const router = useRouter();
 
