@@ -36,7 +36,7 @@ export default function LoginSuccess({ visible, onClose }: LoginSuccessProps) {
           <TouchableOpacity
             onPress={() => {
               onClose();
-              router.push("../Feed");
+              router.push("../Screens/Home");
             }}
             style={{
               backgroundColor: "#8D3E3E",

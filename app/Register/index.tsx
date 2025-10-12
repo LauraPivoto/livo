@@ -1,5 +1,5 @@
 import { Image, View, Text, Touchable, TouchableOpacity } from "react-native";
-import CustomInput from "../../components/input";
+import CustomInput from "../components/input";
 import { useRouter } from "expo-router";
 
 export default function Register() {
@@ -11,7 +11,7 @@ export default function Register() {
             }}
         >
             <Image
-                source={require("../../../assets/images/stack-of-books.png")}
+                source={require("../../assets/images/stack-of-books.png")}
                 style={{ width: 100, height: 100, marginTop: '15%' }}
             />
             <Text style={{ fontSize: 20, marginBottom: 20 }}>Livo</Text>
@@ -20,10 +20,10 @@ export default function Register() {
                 elevation: 5,
             }}>
                 <Text style={{ fontSize: 15, margin: 15 }}>Crie sua conta</Text>
-                <CustomInput placeholder={"Nome de usuário"} icon={require("../../../assets/images/profile.png")} ></CustomInput>
-                <CustomInput placeholder={"Email"} icon={require("../../../assets/images/email.png")} ></CustomInput>
-                <CustomInput placeholder={"Senha"} icon={require("../../../assets/images/lock.png")} ></CustomInput>
-                <CustomInput placeholder={"Confirme sua senha"} icon={require("../../../assets/images/lock.png")} ></CustomInput>
+                <CustomInput placeholder={"Nome de usuário"} icon={require("../../assets/images/profile.png")} ></CustomInput>
+                <CustomInput placeholder={"Email"} icon={require("../../assets/images/email.png")} ></CustomInput>
+                <CustomInput placeholder={"Senha"} icon={require("../../assets/images/lock.png")} ></CustomInput>
+                <CustomInput placeholder={"Confirme sua senha"} icon={require("../../assets/images/lock.png")} ></CustomInput>
                 <TouchableOpacity style={{ alignSelf: 'flex-end', marginTop: 5 }}>
                 </TouchableOpacity>
                 <View style={{ width: '100%', marginHorizontal: 10, marginVertical: '5%', backgroundColor: '#8D3E3E', alignContent: 'center', alignItems: 'center', padding: 15, borderRadius: 10 }}>
