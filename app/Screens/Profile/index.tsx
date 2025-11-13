@@ -4,7 +4,7 @@ import { useState } from "react";
 import CustomInput from "@/app/components/input";
 import LoginSuccess from "@/app/components/login-sucess-modal";
 
-export default function HomeScreen() {
+export default function Profile() {
     const [modalVisible, setModalVisible] = useState(false);
     const router = useRouter();
 
@@ -20,7 +20,7 @@ export default function HomeScreen() {
 
             </View>
 
-            <Image
+            <Image testID="profile-image"
                 source={require('../../../assets/images/user.png')
                 }
                 style={{ width: 200, height: 200, marginTop: 2 }}
@@ -46,17 +46,17 @@ export default function HomeScreen() {
             <Text>Leu recentemente:</Text>
 
             <View style={{ width: '90%', justifyContent: 'center', alignItems: 'center', backgroundColor: 'white', padding: 20, borderRadius: 10, flexDirection: 'row', gap: 20 }}>
-                <Image
+                <Image testID="book-image"
                     source={require('../../../assets/images/the-revels.png')
                     }
                     style={{ width: 90, height: 140, marginTop: 2 }}
                 />
-                <Image
+                <Image testID="book-image"
                     source={require('../../../assets/images/paulo-freire.png')
                     }
                     style={{ width: 90, height: 140, marginTop: 2 }}
                 />
-                <Image
+                <Image testID="book-image"
                     source={require('../../../assets/images/vergonha.png')
                     }
                     style={{ width: 90, height: 140, marginTop: 2 }}
